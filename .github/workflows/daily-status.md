@@ -3,7 +3,6 @@ on:
   schedule: daily
 
 permissions:
-  copilot-requests: write
   contents: read
   issues: read
   pull-requests: read
@@ -18,6 +17,7 @@ engine:
     COPILOT_PROVIDER_MODEL_ID: gpt-5.4
     COPILOT_PROVIDER_WIRE_MODEL: gpt-5.4
     COPILOT_PROVIDER_WIRE_API: responses
+    COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
 
 models:
   allowed:
