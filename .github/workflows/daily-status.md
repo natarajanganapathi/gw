@@ -20,7 +20,7 @@ engine:
 network:
   allowed:
     - defaults
-    - YOUR-RESOURCE.openai.azure.com  # Replace with your Azure Foundry resource domain
+    - aif-adlc-blr.openai.azure.com
 
 safe-outputs:
   create-issue:

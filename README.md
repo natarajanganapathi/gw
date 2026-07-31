@@ -10,7 +10,7 @@ Set these in your GitHub repository under **Settings > Secrets and variables > A
 
 | Secret | Description |
 |--------|-------------|
-| `AZURE_FOUNDRY_BASE_URL` | Your Azure Foundry endpoint URL (e.g. `https://YOUR-RESOURCE.openai.azure.com/openai/v1`) |
+| `AZURE_FOUNDRY_BASE_URL` | Your Azure Foundry endpoint URL: `https://aif-adlc-blr.openai.azure.com/openai/v1` |
 | `AZURE_FOUNDRY_API_KEY` | Your Azure Foundry API key |
 | `COPILOT_GITHUB_TOKEN` | GitHub token with `copilot-requests: write` permission (optional if using BYOK) |
 
@@ -38,22 +38,9 @@ gh secret set AZURE_FOUNDRY_BASE_URL --body "https://YOUR-RESOURCE.openai.azure.
 gh secret set AZURE_FOUNDRY_API_KEY --body "your-api-key-here"
 ```
 
-### 3. Update `network.allowed` in the Workflow
+### 3. `network.allowed` in the Workflow
 
-In `.github/workflows/daily-status.md`, replace `YOUR-RESOURCE.openai.azure.com` with your actual Azure Foundry domain:
-
-```yaml
-network:
-  allowed:
-    - defaults
-    - YOUR-RESOURCE.openai.azure.com
-```
-
-Then recompile:
-
-```bash
-gh aw compile daily-status --approve
-```
+The workflow already allows `aif-adlc-blr.openai.azure.com`. No changes needed unless you switch Azure resources.
 
 ### 4. Run the Workflow
 
