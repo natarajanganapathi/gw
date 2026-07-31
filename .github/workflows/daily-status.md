@@ -7,14 +7,14 @@ permissions:
   issues: read
   pull-requests: read
 
-model: claude-sonnet-4.5
+model: claude-sonnet-4.6
 
 engine:
   id: copilot
 
 models:
   allowed:
-    - claude-sonnet-4.5
+    - claude-sonnet-4.6
 
 network:
   allowed:
