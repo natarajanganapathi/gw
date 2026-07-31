@@ -7,17 +7,13 @@ permissions:
   issues: read
   pull-requests: read
 
-model: gpt-5.4
+model: openai/gpt-5.4
+
+env:
+  OPENAI_BASE_URL: ${{ vars.AZURE_FOUNDRY_BASE_URL }}
 
 engine:
-  id: copilot
-  env:
-    COPILOT_PROVIDER_BASE_URL: ${{ secrets.AZURE_FOUNDRY_BASE_URL }}
-    COPILOT_PROVIDER_API_KEY: ${{ secrets.AZURE_FOUNDRY_API_KEY }}
-    COPILOT_PROVIDER_MODEL_ID: gpt-5.4
-    COPILOT_PROVIDER_WIRE_MODEL: gpt-5.4
-    COPILOT_PROVIDER_WIRE_API: responses
-    COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+  id: opencode
 
 models:
   allowed:
