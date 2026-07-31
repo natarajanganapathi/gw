@@ -6,9 +6,21 @@ permissions:
   contents: read
   issues: read
   pull-requests: read
-  copilot-requests: write
 
-engine: copilot
+model: gpt-4o
+
+engine:
+  id: copilot
+  env:
+    COPILOT_PROVIDER_BASE_URL: ${{ secrets.AZURE_FOUNDRY_BASE_URL }}
+    COPILOT_PROVIDER_API_KEY: ${{ secrets.AZURE_FOUNDRY_API_KEY }}
+    COPILOT_PROVIDER_TYPE: azure
+    COPILOT_PROVIDER_WIRE_API: responses
+
+network:
+  allowed:
+    - defaults
+    - YOUR-RESOURCE.openai.azure.com  # Replace with your Azure Foundry resource domain
 
 safe-outputs:
   create-issue:
