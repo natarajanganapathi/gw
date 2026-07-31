@@ -14,6 +14,10 @@ Set these in your GitHub repository under **Settings > Secrets and variables > A
 | `AZURE_FOUNDRY_API_KEY` | Your Azure Foundry API key |
 | `COPILOT_GITHUB_TOKEN` | GitHub token with `copilot-requests: write` permission (optional if using BYOK) |
 
+### Model
+
+The workflow uses model **`gpt-5.4`** (deployment name: `gpt-5.4`). Set `COPILOT_PROVIDER_MODEL_ID` to your deployment name if it differs.
+
 ### Variables
 
 | Variable | Description |

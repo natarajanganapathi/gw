@@ -7,7 +7,7 @@ permissions:
   issues: read
   pull-requests: read
 
-model: gpt-4o
+model: gpt-5.4
 
 engine:
   id: copilot
@@ -15,6 +15,7 @@ engine:
     COPILOT_PROVIDER_BASE_URL: ${{ secrets.AZURE_FOUNDRY_BASE_URL }}
     COPILOT_PROVIDER_API_KEY: ${{ secrets.AZURE_FOUNDRY_API_KEY }}
     COPILOT_PROVIDER_TYPE: azure
+    COPILOT_PROVIDER_MODEL_ID: gpt-5.4
     COPILOT_PROVIDER_WIRE_API: responses
 
 network:
