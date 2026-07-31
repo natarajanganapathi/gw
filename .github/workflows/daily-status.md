@@ -7,14 +7,14 @@ permissions:
   issues: read
   pull-requests: read
 
-model: claude-sonnet-4.6
+model: gpt-4o
 
 engine:
   id: copilot
 
 models:
   allowed:
-    - claude-sonnet-4.6
+    - gpt-4o
 
 network:
   allowed:
