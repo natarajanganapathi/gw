@@ -18,6 +18,10 @@ engine:
     COPILOT_PROVIDER_WIRE_MODEL: gpt-5.4
     COPILOT_PROVIDER_WIRE_API: responses
 
+models:
+  allowed:
+    - gpt-5.4
+
 network:
   allowed:
     - defaults
